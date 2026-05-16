@@ -152,11 +152,11 @@ export default function Contact({ profile }: Props) {
                 Full-time · Freelance · Consulting · Collaboration
               </p>
             </div>
-            <div className="flex items-center gap-3 flex-shrink-0">
+            <div className="flex flex-col md:flex-shrink-0 items-center gap-3">
               <button
                 onClick={copy}
                 data-hover
-                className="btn btn-o text-sm px-4 py-2.5 gap-2"
+                className="order-2 md:order-1 btn btn-o text-sm px-4 py-2.5 gap-2 w-full md:w-fit"
               >
                 {copied ? (
                   <RiCheckLine size={14} className="text-green-400" />
@@ -165,7 +165,11 @@ export default function Contact({ profile }: Props) {
                 )}
                 {copied ? "Copied!" : "Copy Email"}
               </button>
-              <a href="/hire-me" data-hover className="btn btn-v text-sm">
+              <a
+                href="/hire-me"
+                data-hover
+                className="order-1 md:order-2 btn btn-v text-sm w-full md:w-fit"
+              >
                 Start a Project <RiArrowRightLine />
               </a>
             </div>

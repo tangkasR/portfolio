@@ -63,7 +63,7 @@ export default function About({ profile }: Props) {
       <div ref={ref} className="wrap">
 
         {/* Header */}
-        <motion.div {...up(0)} className="mb-20 max-w-2xl">
+        <motion.div {...up(0)} className="mb-6 max-w-2xl">
           <div className="slabel mb-4">About Me</div>
           <h2 className="text-5xl lg:text-6xl font-bold text-white leading-tight mb-5">
             I build for the<br /><span className="gt">full stack.</span>
@@ -111,8 +111,8 @@ export default function About({ profile }: Props) {
             {/* Stats row */}
             <div className="grid grid-cols-3 gap-3 mt-6">
               {[
-                { n: '1+', l: 'Years Exp' },
-                { n: '2+', l: 'Projects' },
+                { n: '2+', l: 'Years Exp' },
+                { n: '4+', l: 'Projects' },
                 { n: '14', l: 'Tech Skills' },
               ].map((s, i) => (
                 <motion.div key={i} {...up(0.3 + i * 0.07)}
